@@ -1,0 +1,596 @@
+{
+  "hardware": {
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python_version": "3.12.6",
+    "cpu_count": 8,
+    "total_ram_gb": 8.0
+  },
+  "video_meta": {
+    "video_path": "/Users/harshilbharatbhaiprajapati/Documents/ATHLETIQ-AI/datasets/benchmark_clips/squat_mathworks.mp4",
+    "width": 720,
+    "height": 1280,
+    "source_fps": 59.97,
+    "total_frames_reported": 1299,
+    "frames_sampled": 60,
+    "frame_step": 3
+  },
+  "results": [
+    {
+      "model_id": "rtmpose_s_coco",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 370.61,
+      "mean_inference_ms": 149.42,
+      "p50_inference_ms": 152.58,
+      "p95_inference_ms": 198.6,
+      "effective_fps": 6.69,
+      "peak_rss_mb": 292.84,
+      "mean_keypoint_confidence": 0.8846,
+      "p10_keypoint_confidence": 0.7324,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.003729,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": null
+    },
+    {
+      "model_id": "rtmpose_m_coco",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 188.88,
+      "mean_inference_ms": 250.03,
+      "p50_inference_ms": 222.25,
+      "p95_inference_ms": 376.34,
+      "effective_fps": 4.0,
+      "peak_rss_mb": 274.17,
+      "mean_keypoint_confidence": 0.8748,
+      "p10_keypoint_confidence": 0.7417,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.003079,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": null
+    },
+    {
+      "model_id": "rtmpose_l_coco",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 0,
+      "detection_success_rate": 0.0,
+      "cold_load_ms": 0.0,
+      "mean_inference_ms": 0.0,
+      "p50_inference_ms": 0.0,
+      "p95_inference_ms": 0.0,
+      "effective_fps": 0.0,
+      "peak_rss_mb": 203.171875,
+      "mean_keypoint_confidence": 0.0,
+      "p10_keypoint_confidence": 0.0,
+      "missing_landmark_pct": 100.0,
+      "core_joint_missing_pct": 100.0,
+      "normalized_rms_jitter_2d": 0.0,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "model_id": "mediapipe_lite",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 11606.21,
+      "mean_inference_ms": 16.79,
+      "p50_inference_ms": 15.77,
+      "p95_inference_ms": 18.27,
+      "effective_fps": 59.55,
+      "peak_rss_mb": 309.95,
+      "mean_keypoint_confidence": 0.969,
+      "p10_keypoint_confidence": 0.9323,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.003369,
+      "supports_3d": true,
+      "bone_length_cv_3d": 0.0518,
+      "jitter_3d": 0.022808,
+      "error": null
+    },
+    {
+      "model_id": "mediapipe_full",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 4700.17,
+      "mean_inference_ms": 21.43,
+      "p50_inference_ms": 20.53,
+      "p95_inference_ms": 29.22,
+      "effective_fps": 46.65,
+      "peak_rss_mb": 338.91,
+      "mean_keypoint_confidence": 0.9691,
+      "p10_keypoint_confidence": 0.9113,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.002792,
+      "supports_3d": true,
+      "bone_length_cv_3d": 0.0561,
+      "jitter_3d": 0.029914,
+      "error": null
+    },
+    {
+      "model_id": "mediapipe_heavy",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 9226.13,
+      "mean_inference_ms": 104.75,
+      "p50_inference_ms": 105.27,
+      "p95_inference_ms": 129.88,
+      "effective_fps": 9.55,
+      "peak_rss_mb": 258.36,
+      "mean_keypoint_confidence": 0.9818,
+      "p10_keypoint_confidence": 0.9628,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.002796,
+      "supports_3d": true,
+      "bone_length_cv_3d": 0.0809,
+      "jitter_3d": 0.028869,
+      "error": null
+    },
+    {
+      "model_id": "movenet_lightning",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 6735.71,
+      "mean_inference_ms": 3.77,
+      "p50_inference_ms": 3.44,
+      "p95_inference_ms": 5.42,
+      "effective_fps": 265.04,
+      "peak_rss_mb": 288.06,
+      "mean_keypoint_confidence": 0.4878,
+      "p10_keypoint_confidence": 0.3769,
+      "missing_landmark_pct": 1.37,
+      "core_joint_missing_pct": 1.94,
+      "normalized_rms_jitter_2d": 0.012917,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": null
+    },
+    {
+      "model_id": "movenet_thunder",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 6329.12,
+      "mean_inference_ms": 22.67,
+      "p50_inference_ms": 20.67,
+      "p95_inference_ms": 32.46,
+      "effective_fps": 44.11,
+      "peak_rss_mb": 293.64,
+      "mean_keypoint_confidence": 0.5488,
+      "p10_keypoint_confidence": 0.4011,
+      "missing_landmark_pct": 1.27,
+      "core_joint_missing_pct": 1.81,
+      "normalized_rms_jitter_2d": 0.008793,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": null
+    },
+    {
+      "model_id": "rtmw_l_wholebody",
+      "clip_name": "squat_mathworks",
+      "frames_processed": 60,
+      "detection_success_rate": 1.0,
+      "cold_load_ms": 88822.28,
+      "mean_inference_ms": 576.32,
+      "p50_inference_ms": 502.68,
+      "p95_inference_ms": 908.02,
+      "effective_fps": 1.74,
+      "peak_rss_mb": 352.47,
+      "mean_keypoint_confidence": 0.9388,
+      "p10_keypoint_confidence": 0.8204,
+      "missing_landmark_pct": 0.0,
+      "core_joint_missing_pct": 0.0,
+      "normalized_rms_jitter_2d": 0.00293,
+      "supports_3d": false,
+      "bone_length_cv_3d": null,
+      "jitter_3d": null,
+      "error": null
+    }
+  ],
+  "assessments_3d": [
+    {
+      "model_id": "mediapipe_heavy_3d",
+      "runnable_locally": true,
+      "commercial_eligible": true,
+      "reason": "Apache-2.0 code + weights; emits 33 hip-centered root_relative_m landmarks locally on CPU.",
+      "hardware_notes": "Verified runnable on Apple M2 CPU in Python 3.12."
+    },
+    {
+      "model_id": "fmpose3d_humans",
+      "runnable_locally": false,
+      "commercial_eligible": false,
+      "reason": "Pretrained Hugging Face weights (MLAdaptiveIntelligence/FMPose3D) carry Non-Commercial (NC) license due to Human3.6M/MPI-INF-3DHP training; requires separate PyTorch+fmpose3d install and CUDA GPU for published 145 FPS (N=40 flow-matching hypotheses). Deferred on 8 GB M2 CPU-only host.",
+      "hardware_notes": "Author benchmark hardware: NVIDIA RTX 4090 / 4090D."
+    },
+    {
+      "model_id": "rtmw3d_l",
+      "runnable_locally": false,
+      "commercial_eligible": false,
+      "reason": "Trained on Cocktail14 + H3WB (Human3.6M WholeBody), inheriting academic-only dataset terms. 65M-98M parameter ONNX weights exceed latency/memory target for 8 GB M2 real-time CPU processing.",
+      "hardware_notes": "Recommended GPU execution (~65M-98M params)."
+    },
+    {
+      "model_id": "motionagformer_xs",
+      "runnable_locally": false,
+      "commercial_eligible": false,
+      "reason": "Apache-2.0 code, but official pretrained checkpoints are trained on Human3.6M (academic-only) and require a separate COCO-17->H36M-17 converter + 27/81/243-frame temporal buffer. Blocked by commercial license hard gate.",
+      "hardware_notes": "XS (2.2M params) / S (4.8M params) feasible on CPU/MPS if commercially retrained."
+    },
+    {
+      "model_id": "motionbert_dstformer",
+      "runnable_locally": false,
+      "commercial_eligible": false,
+      "reason": "Academic Human3.6M checkpoint lineage + 42.3M params / 174.8G MACs per 243-frame window is ~3.6x heavier than MotionAGFormer-B.",
+      "hardware_notes": "GPU recommended."
+    },
+    {
+      "model_id": "videopose3d",
+      "runnable_locally": false,
+      "commercial_eligible": false,
+      "reason": "Disqualified: archived repository and CC BY-NC non-commercial license.",
+      "hardware_notes": "Historical reference only."
+    }
+  ],
+  "comparison_grid_path": "/Users/harshilbharatbhaiprajapati/Documents/ATHLETIQ-AI/backend/app/research/pose_benchmark/reports/phase2/comparison_grid_squat_mathworks.png",
+  "registry": {
+    "rtmpose_s_coco": {
+      "metadata": {
+        "model_id": "rtmpose_s_coco",
+        "name": "RTMPose",
+        "variant": "RTMPose-S (COCO-256x192)",
+        "task_type": "pose_2d",
+        "version": "1.0-coco",
+        "source_repo": "https://github.com/open-mmlab/mmpose",
+        "checkpoint_location": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-s_simcc-body7_pt-body7_420e-256x192-acd4a1ef_20230504.zip",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "OpenMMLab / Pure COCO config avoids AIC; ONNX SDK bundle uses body7 unless exported from pure coco config",
+        "training_datasets": [
+          "COCO Keypoints"
+        ],
+        "commercial_status": "cleared_with_pure_coco_export",
+        "keypoint_format": "coco_17",
+        "input_resolution": "256x192",
+        "hardware_requirements": "CPU / CoreML / CUDA via ONNX Runtime (~22-24 MB)",
+        "selection_status": "candidate",
+        "notes": "Lightweight top-down SimCC baseline; pure COCO config achieves 71.6% AP."
+      },
+      "benchmark_results": {}
+    },
+    "rtmpose_m_coco": {
+      "metadata": {
+        "model_id": "rtmpose_m_coco",
+        "name": "RTMPose",
+        "variant": "RTMPose-M (COCO-256x192)",
+        "task_type": "pose_2d",
+        "version": "1.0-coco",
+        "source_repo": "https://github.com/open-mmlab/mmpose",
+        "checkpoint_location": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-m_simcc-coco_pt-aic-coco_420e-256x192-d8dd5ca4_20230127.zip",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0 (Pure COCO config: rtmpose-m_8xb256-420e_coco-256x192)",
+        "training_datasets": [
+          "COCO Keypoints"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "coco_17",
+        "input_resolution": "256x192",
+        "hardware_requirements": "CPU / CoreML / CUDA via ONNX Runtime (~52-55 MB)",
+        "selection_status": "candidate",
+        "notes": "Balanced top-down SimCC candidate; pure COCO achieves 74.6% AP."
+      },
+      "benchmark_results": {}
+    },
+    "rtmpose_l_coco": {
+      "metadata": {
+        "model_id": "rtmpose_l_coco",
+        "name": "RTMPose",
+        "variant": "RTMPose-L (COCO-256x192)",
+        "task_type": "pose_2d",
+        "version": "1.0-coco",
+        "source_repo": "https://github.com/open-mmlab/mmpose",
+        "checkpoint_location": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-l_simcc-coco_pt-aic-coco_420e-256x192-1352a4d2_20230127.zip",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0 (Pure COCO config available)",
+        "training_datasets": [
+          "COCO Keypoints"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "coco_17",
+        "input_resolution": "256x192",
+        "hardware_requirements": "CPU / CoreML / CUDA via ONNX Runtime (~105-110 MB)",
+        "selection_status": "candidate",
+        "notes": "High-accuracy top-down COCO-17 variant."
+      },
+      "benchmark_results": {}
+    },
+    "rtmw_l_wholebody": {
+      "metadata": {
+        "model_id": "rtmw_l_wholebody",
+        "name": "RTMW",
+        "variant": "RTMW-L (256x192 / 384x288)",
+        "task_type": "pose_2d",
+        "version": "1.0-cocktail14",
+        "source_repo": "https://github.com/open-mmlab/mmpose",
+        "checkpoint_location": "https://download.openmmlab.com/mmpose/v1/projects/rtmw/onnx_sdk/rtmw-dw-x-l_simcc-cocktail14_270e-256x192_20231122.zip",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Restricted Dataset Lineage (Cocktail14 includes Human3.6M, MPII, AI Challenger, InterHand)",
+        "training_datasets": [
+          "Cocktail14"
+        ],
+        "commercial_status": "research_only",
+        "keypoint_format": "coco_wholebody_133",
+        "input_resolution": "256x192",
+        "hardware_requirements": "CPU / CoreML / CUDA via ONNX Runtime",
+        "selection_status": "candidate",
+        "notes": "Evaluated in Phase 2 to quantify whole-body foot/hand utility vs core joint latency."
+      },
+      "benchmark_results": {}
+    },
+    "mediapipe_lite": {
+      "metadata": {
+        "model_id": "mediapipe_lite",
+        "name": "MediaPipe Pose Landmarker",
+        "variant": "Lite",
+        "task_type": "pose_2d",
+        "version": "float16-v1",
+        "source_repo": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+        "checkpoint_location": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0",
+        "training_datasets": [
+          "Google Internal Licensed Pose Datasets"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "blazepose_33",
+        "input_resolution": "256x256 (internal ROI)",
+        "hardware_requirements": "CPU / TFLite / WASM (~5.8 MB)",
+        "selection_status": "candidate",
+        "notes": "Ultra-fast commercially cleared baseline emitting 2D + root-relative 3D world landmarks."
+      },
+      "benchmark_results": {}
+    },
+    "mediapipe_full": {
+      "metadata": {
+        "model_id": "mediapipe_full",
+        "name": "MediaPipe Pose Landmarker",
+        "variant": "Full",
+        "task_type": "pose_2d",
+        "version": "float16-v1",
+        "source_repo": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+        "checkpoint_location": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0",
+        "training_datasets": [
+          "Google Internal Licensed Pose Datasets"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "blazepose_33",
+        "input_resolution": "256x256 (internal ROI)",
+        "hardware_requirements": "CPU / TFLite / WASM (~9.4 MB)",
+        "selection_status": "candidate",
+        "notes": "Balanced MediaPipe variant with heel + foot index landmarks and root-relative 3D world coordinates."
+      },
+      "benchmark_results": {}
+    },
+    "mediapipe_heavy": {
+      "metadata": {
+        "model_id": "mediapipe_heavy",
+        "name": "MediaPipe Pose Landmarker",
+        "variant": "Heavy",
+        "task_type": "pose_2d",
+        "version": "float16-v1",
+        "source_repo": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+        "checkpoint_location": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/1/pose_landmarker_heavy.task",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0",
+        "training_datasets": [
+          "Google Internal Licensed Pose Datasets"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "blazepose_33",
+        "input_resolution": "256x256 (internal ROI)",
+        "hardware_requirements": "CPU / GPU / TFLite (~30.7 MB)",
+        "selection_status": "candidate",
+        "notes": "Highest-accuracy commercially cleared BlazePose variant; emits 33 2D + uncalibrated 3D world landmarks."
+      },
+      "benchmark_results": {}
+    },
+    "movenet_lightning": {
+      "metadata": {
+        "model_id": "movenet_lightning",
+        "name": "MoveNet",
+        "variant": "SinglePose Lightning",
+        "task_type": "pose_2d",
+        "version": "v4-tflite",
+        "source_repo": "https://www.tensorflow.org/hub/tutorials/movenet",
+        "checkpoint_location": "https://tfhub.dev/google/lite-model/movenet/singlepose/lightning/tflite/float16/4?lite-format=tflite",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0",
+        "training_datasets": [
+          "COCO Keypoints",
+          "Google Active"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "coco_17",
+        "input_resolution": "192x192",
+        "hardware_requirements": "CPU / TFLite (~4.8 MB)",
+        "selection_status": "candidate",
+        "notes": "Ultra-fast lightweight bottom-up baseline."
+      },
+      "benchmark_results": {}
+    },
+    "movenet_thunder": {
+      "metadata": {
+        "model_id": "movenet_thunder",
+        "name": "MoveNet",
+        "variant": "SinglePose Thunder",
+        "task_type": "pose_2d",
+        "version": "v4-tflite",
+        "source_repo": "https://www.tensorflow.org/hub/tutorials/movenet",
+        "checkpoint_location": "https://tfhub.dev/google/lite-model/movenet/singlepose/thunder/tflite/float16/4?lite-format=tflite",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Apache-2.0",
+        "training_datasets": [
+          "COCO Keypoints",
+          "Google Active"
+        ],
+        "commercial_status": "cleared",
+        "keypoint_format": "coco_17",
+        "input_resolution": "256x256",
+        "hardware_requirements": "CPU / TFLite (~12.6 MB)",
+        "selection_status": "candidate",
+        "notes": "Higher-accuracy MoveNet baseline."
+      },
+      "benchmark_results": {}
+    },
+    "fmpose3d_humans": {
+      "metadata": {
+        "model_id": "fmpose3d_humans",
+        "name": "FMPose3D",
+        "variant": "Human3.6M (CVPR 2026)",
+        "task_type": "pose_3d",
+        "version": "cvpr2026",
+        "source_repo": "https://github.com/AdaptiveMotorControlLab/FMPose3D",
+        "checkpoint_location": "https://huggingface.co/MLAdaptiveIntelligence/FMPose3D/resolve/main/fmpose3d_humans.pth",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Non-Commercial (NC)",
+        "training_datasets": [
+          "Human3.6M",
+          "MPI-INF-3DHP"
+        ],
+        "commercial_status": "research_only",
+        "keypoint_format": "h36m_17",
+        "input_resolution": "17x2 H36M 2D poses",
+        "hardware_requirements": "PyTorch GPU recommended (N=40 flow-matching hypotheses)",
+        "selection_status": "candidate",
+        "notes": "Single-frame flow matching 3D lifter; non-commercial weights prevent direct commercial SaaS shipping."
+      },
+      "benchmark_results": {}
+    },
+    "rtmw3d_l": {
+      "metadata": {
+        "model_id": "rtmw3d_l",
+        "name": "RTMW3D",
+        "variant": "RTMW3D-L (133 kp)",
+        "task_type": "pose_3d",
+        "version": "1.0",
+        "source_repo": "https://github.com/open-mmlab/mmpose",
+        "checkpoint_location": "https://huggingface.co/Soykaf/RTMW3D-x",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Restricted Dataset Lineage (Cocktail14 + H3WB)",
+        "training_datasets": [
+          "Cocktail14",
+          "H3WB"
+        ],
+        "commercial_status": "research_only",
+        "keypoint_format": "coco_wholebody_133",
+        "input_resolution": "384x288",
+        "hardware_requirements": "~65M-98M params; GPU recommended",
+        "selection_status": "candidate",
+        "notes": "Direct 3D whole-body estimator; Human3.6M lineage blocks commercial deployment without retraining."
+      },
+      "benchmark_results": {}
+    },
+    "motionagformer_xs": {
+      "metadata": {
+        "model_id": "motionagformer_xs",
+        "name": "MotionAGFormer",
+        "variant": "XS (27-frame) / S (81-frame)",
+        "task_type": "pose_3d",
+        "version": "wacv2024",
+        "source_repo": "https://github.com/TaatiTeam/MotionAGFormer",
+        "checkpoint_location": "https://github.com/TaatiTeam/MotionAGFormer",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Academic Dataset Lineage (Human3.6M)",
+        "training_datasets": [
+          "Human3.6M"
+        ],
+        "commercial_status": "research_only",
+        "keypoint_format": "h36m_17",
+        "input_resolution": "27x17x3 / 81x17x3",
+        "hardware_requirements": "PyTorch CPU/MPS/CUDA (2.2M-4.8M params)",
+        "selection_status": "candidate",
+        "notes": "Temporally coherent transformer+GCN 3D lifter; requires COCO->H36M mapping and commercial MoCap retraining for SaaS."
+      },
+      "benchmark_results": {}
+    },
+    "motionbert_dstformer": {
+      "metadata": {
+        "model_id": "motionbert_dstformer",
+        "name": "MotionBERT",
+        "variant": "DSTformer (243-frame)",
+        "task_type": "pose_3d",
+        "version": "iccv2023",
+        "source_repo": "https://github.com/Walter0807/MotionBERT",
+        "checkpoint_location": "https://huggingface.co/walterzhu/MotionBERT",
+        "checkpoint_sha256": null,
+        "code_license": "Apache-2.0",
+        "weight_license": "Academic Dataset Lineage (Human3.6M)",
+        "training_datasets": [
+          "Human3.6M"
+        ],
+        "commercial_status": "research_only",
+        "keypoint_format": "h36m_17",
+        "input_resolution": "243x17x3",
+        "hardware_requirements": "PyTorch GPU recommended (~42.3M params, 174.8G MACs)",
+        "selection_status": "candidate",
+        "notes": "Heavyweight temporal lifter; ~3.6x heavier than MotionAGFormer-B."
+      },
+      "benchmark_results": {}
+    },
+    "videopose3d": {
+      "metadata": {
+        "model_id": "videopose3d",
+        "name": "VideoPose3D",
+        "variant": "Temporal Dilated Conv (Historical)",
+        "task_type": "pose_3d",
+        "version": "cvpr2019-archived",
+        "source_repo": "https://github.com/facebookresearch/VideoPose3D",
+        "checkpoint_location": "archived",
+        "checkpoint_sha256": null,
+        "code_license": "CC BY-NC",
+        "weight_license": "CC BY-NC",
+        "training_datasets": [
+          "Human3.6M"
+        ],
+        "commercial_status": "prohibited",
+        "keypoint_format": "h36m_17",
+        "input_resolution": "243x17x2",
+        "hardware_requirements": "PyTorch CPU/GPU",
+        "selection_status": "rejected",
+        "notes": "Disqualified: archived repository & CC BY-NC non-commercial license."
+      },
+      "benchmark_results": {}
+    }
+  }
+}

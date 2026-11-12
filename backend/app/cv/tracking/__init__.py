@@ -1,0 +1,2 @@
+"""Temporal tracking & smoothing package."""
+

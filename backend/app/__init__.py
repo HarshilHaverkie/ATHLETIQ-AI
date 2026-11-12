@@ -1,0 +1,2 @@
+"""AthletiQ AI backend package."""
+

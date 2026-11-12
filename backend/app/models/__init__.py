@@ -1,0 +1,70 @@
+"""ORM model exports for Alembic metadata discovery."""
+
+from app.core.database import Base
+from app.models.analysis import (
+    Activity,
+    AnalysisSession,
+    ModelBenchmark,
+    ModelRegistry,
+    PoseLandmark,
+    PosePrediction,
+    ProcessingJob,
+    Sport,
+    UploadedVideo,
+    VideoMetadata,
+)
+from app.models.biomechanics import (
+    AIExplanation,
+    AuditLog,
+    ComparisonSession,
+    JointMeasurement,
+    KnowledgeArticle,
+    MovementMetric,
+    MovementPhase,
+    ReferenceMovement,
+    Report,
+    TechniqueObservation,
+)
+from app.models.identity import (
+    Athlete,
+    Coach,
+    Permission,
+    Role,
+    RolePermission,
+    User,
+    Workspace,
+    WorkspaceMember,
+)
+
+__all__ = [
+    "Base",
+    "Role",
+    "Permission",
+    "RolePermission",
+    "User",
+    "Workspace",
+    "WorkspaceMember",
+    "Coach",
+    "Athlete",
+    "Sport",
+    "Activity",
+    "UploadedVideo",
+    "VideoMetadata",
+    "ModelRegistry",
+    "ModelBenchmark",
+    "AnalysisSession",
+    "ProcessingJob",
+    "PosePrediction",
+    "PoseLandmark",
+    "MovementPhase",
+    "JointMeasurement",
+    "MovementMetric",
+    "TechniqueObservation",
+    "ReferenceMovement",
+    "ComparisonSession",
+    "Report",
+    "KnowledgeArticle",
+    "AIExplanation",
+    "AuditLog",
+]
+

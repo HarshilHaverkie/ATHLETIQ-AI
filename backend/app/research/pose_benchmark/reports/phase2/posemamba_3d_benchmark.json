@@ -1,0 +1,668 @@
+{
+  "hardware": {
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python_version": "3.12.6",
+    "cpu_count": 8,
+    "total_ram_gb": 8.0
+  },
+  "clips": {
+    "squat_mathworks": {
+      "video_meta": {
+        "video_path": "/Users/harshilbharatbhaiprajapati/Documents/ATHLETIQ-AI/datasets/benchmark_clips/squat_mathworks.mp4",
+        "width": 720,
+        "height": 1280,
+        "source_fps": 59.97,
+        "total_frames_reported": 1299,
+        "frames_sampled": 60,
+        "frame_step": 3
+      },
+      "rtmpose_m_metrics": {
+        "model_id": "rtmpose_m_coco",
+        "clip_name": "squat_mathworks",
+        "frames_processed": 60,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 234.3,
+        "mean_inference_ms": 56.31,
+        "p50_inference_ms": 55.68,
+        "p95_inference_ms": 62.72,
+        "effective_fps": 17.76,
+        "peak_rss_mb": 667.58,
+        "mean_keypoint_confidence": 0.8748,
+        "p10_keypoint_confidence": 0.7417,
+        "missing_landmark_pct": 0.0,
+        "core_joint_missing_pct": 0.0,
+        "normalized_rms_jitter_2d": 0.003079,
+        "supports_3d": false,
+        "bone_length_cv_3d": null,
+        "jitter_3d": null,
+        "error": null
+      },
+      "posemamba_l_metrics": {
+        "model_id": "posemamba_l",
+        "clip_name": "squat_mathworks",
+        "frames_processed": 60,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 441.01,
+        "mean_inference_ms": 339.56,
+        "p50_inference_ms": 339.56,
+        "p95_inference_ms": 339.56,
+        "effective_fps": 2.94,
+        "peak_rss_mb": 723.66,
+        "mean_keypoint_confidence": 0.8426,
+        "p10_keypoint_confidence": 0.7225,
+        "missing_landmark_pct": 0.0,
+        "core_joint_missing_pct": 0.0,
+        "normalized_rms_jitter_2d": 0.0,
+        "supports_3d": true,
+        "bone_length_cv_3d": 0.1434,
+        "jitter_3d": 0.004858,
+        "error": null
+      },
+      "posemamba_details": {
+        "active_device": "mps",
+        "flip_tta": true,
+        "sequence_elapsed_ms": 20373.73,
+        "per_frame_amortized_ms": 339.56,
+        "effective_fps": 2.94,
+        "raw_bone_length_cv_3d": 0.1434,
+        "smoothed_bone_length_cv_3d": 0.1364,
+        "raw_jitter_3d": 0.004858,
+        "smoothed_jitter_3d": 0.002591
+      },
+      "memory_mb": {
+        "rss_start_mb": 550.92,
+        "rss_peak_2d_mb": 667.58,
+        "rss_after_2d_release_mb": 666.17,
+        "rss_peak_3d_mb": 723.66,
+        "rss_after_3d_release_mb": 474.97
+      },
+      "biomechanics": {
+        "analysis_quality": "high",
+        "mean_confidence_2d": 0.8748,
+        "missing_landmark_pct_2d": 0.0,
+        "repetitions_detected": 0,
+        "angles_2d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 158.42,
+            "max_deg": 179.89,
+            "mean_deg": 171.32,
+            "rom_deg": 21.47
+          },
+          "right_knee_flexion": {
+            "min_deg": 130.7,
+            "max_deg": 178.33,
+            "mean_deg": 166.48,
+            "rom_deg": 47.63
+          },
+          "left_hip_flexion": {
+            "min_deg": 155.07,
+            "max_deg": 168.47,
+            "mean_deg": 161.5,
+            "rom_deg": 13.41
+          },
+          "right_hip_flexion": {
+            "min_deg": 157.61,
+            "max_deg": 179.7,
+            "mean_deg": 168.82,
+            "rom_deg": 22.08
+          },
+          "left_elbow_angle": {
+            "min_deg": 76.54,
+            "max_deg": 176.22,
+            "mean_deg": 161.68,
+            "rom_deg": 99.68
+          },
+          "right_elbow_angle": {
+            "min_deg": 141.5,
+            "max_deg": 176.77,
+            "mean_deg": 167.13,
+            "rom_deg": 35.27
+          },
+          "trunk_inclination": {
+            "min_deg": 0.0,
+            "max_deg": 10.91,
+            "mean_deg": 2.66,
+            "rom_deg": 10.91
+          }
+        },
+        "angles_3d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 119.05,
+            "max_deg": 168.9,
+            "mean_deg": 147.16,
+            "rom_deg": 49.85
+          },
+          "right_knee_flexion": {
+            "min_deg": 133.29,
+            "max_deg": 179.55,
+            "mean_deg": 156.69,
+            "rom_deg": 46.26
+          },
+          "left_hip_flexion": {
+            "min_deg": 152.65,
+            "max_deg": 176.55,
+            "mean_deg": 166.74,
+            "rom_deg": 23.89
+          },
+          "right_hip_flexion": {
+            "min_deg": 159.19,
+            "max_deg": 178.11,
+            "mean_deg": 170.35,
+            "rom_deg": 18.92
+          },
+          "left_elbow_angle": {
+            "min_deg": 90.38,
+            "max_deg": 160.4,
+            "mean_deg": 151.43,
+            "rom_deg": 70.02
+          },
+          "right_elbow_angle": {
+            "min_deg": 73.49,
+            "max_deg": 156.76,
+            "mean_deg": 142.47,
+            "rom_deg": 83.27
+          },
+          "trunk_inclination": {
+            "min_deg": 12.2,
+            "max_deg": 15.24,
+            "mean_deg": 13.97,
+            "rom_deg": 3.04
+          }
+        },
+        "symmetry": [
+          {
+            "joint_group": "knee_flexion",
+            "left_key": "left_knee_flexion",
+            "right_key": "right_knee_flexion",
+            "left_rom_deg": 21.47,
+            "right_rom_deg": 47.63,
+            "rom_diff_deg": 26.16,
+            "left_min_deg": 158.42,
+            "right_min_deg": 130.7,
+            "min_angle_diff_deg": 27.72,
+            "mean_instant_diff_deg": 8.64,
+            "max_instant_diff_deg": 34.73,
+            "peak_diff_frame": 59,
+            "paired_valid_pct": 100.0
+          },
+          {
+            "joint_group": "hip_flexion",
+            "left_key": "left_hip_flexion",
+            "right_key": "right_hip_flexion",
+            "left_rom_deg": 13.41,
+            "right_rom_deg": 22.08,
+            "rom_diff_deg": 8.67,
+            "left_min_deg": 155.07,
+            "right_min_deg": 157.61,
+            "min_angle_diff_deg": 2.54,
+            "mean_instant_diff_deg": 8.63,
+            "max_instant_diff_deg": 19.81,
+            "peak_diff_frame": 59,
+            "paired_valid_pct": 100.0
+          },
+          {
+            "joint_group": "elbow_angle",
+            "left_key": "left_elbow_angle",
+            "right_key": "right_elbow_angle",
+            "left_rom_deg": 99.68,
+            "right_rom_deg": 35.27,
+            "rom_diff_deg": 64.41,
+            "left_min_deg": 76.54,
+            "right_min_deg": 141.5,
+            "min_angle_diff_deg": 64.96,
+            "mean_instant_diff_deg": 12.32,
+            "max_instant_diff_deg": 81.53,
+            "peak_diff_frame": 56,
+            "paired_valid_pct": 100.0
+          }
+        ]
+      }
+    },
+    "squat_wikimedia": {
+      "video_meta": {
+        "video_path": "/Users/harshilbharatbhaiprajapati/Documents/ATHLETIQ-AI/datasets/benchmark_clips/squat_wikimedia.webm",
+        "width": 1280,
+        "height": 720,
+        "source_fps": 30.0,
+        "total_frames_reported": 213,
+        "frames_sampled": 60,
+        "frame_step": 2
+      },
+      "rtmpose_m_metrics": {
+        "model_id": "rtmpose_m_coco",
+        "clip_name": "squat_wikimedia",
+        "frames_processed": 60,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 69.3,
+        "mean_inference_ms": 63.96,
+        "p50_inference_ms": 61.32,
+        "p95_inference_ms": 76.2,
+        "effective_fps": 15.63,
+        "peak_rss_mb": 791.36,
+        "mean_keypoint_confidence": 0.6942,
+        "p10_keypoint_confidence": 0.5319,
+        "missing_landmark_pct": 0.29,
+        "core_joint_missing_pct": 0.14,
+        "normalized_rms_jitter_2d": 0.018229,
+        "supports_3d": false,
+        "bone_length_cv_3d": null,
+        "jitter_3d": null,
+        "error": null
+      },
+      "posemamba_l_metrics": {
+        "model_id": "posemamba_l",
+        "clip_name": "squat_wikimedia",
+        "frames_processed": 60,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 338.51,
+        "mean_inference_ms": 330.61,
+        "p50_inference_ms": 330.61,
+        "p95_inference_ms": 330.61,
+        "effective_fps": 3.02,
+        "peak_rss_mb": 1004.14,
+        "mean_keypoint_confidence": 0.6981,
+        "p10_keypoint_confidence": 0.5595,
+        "missing_landmark_pct": 0.1,
+        "core_joint_missing_pct": 0.14,
+        "normalized_rms_jitter_2d": 0.0,
+        "supports_3d": true,
+        "bone_length_cv_3d": 0.0362,
+        "jitter_3d": 0.004505,
+        "error": null
+      },
+      "posemamba_details": {
+        "active_device": "mps",
+        "flip_tta": true,
+        "sequence_elapsed_ms": 19836.77,
+        "per_frame_amortized_ms": 330.61,
+        "effective_fps": 3.02,
+        "raw_bone_length_cv_3d": 0.0362,
+        "smoothed_bone_length_cv_3d": 0.0346,
+        "raw_jitter_3d": 0.004505,
+        "smoothed_jitter_3d": 0.002498
+      },
+      "memory_mb": {
+        "rss_start_mb": 664.06,
+        "rss_peak_2d_mb": 791.36,
+        "rss_after_2d_release_mb": 790.89,
+        "rss_peak_3d_mb": 1004.14,
+        "rss_after_3d_release_mb": 285.25
+      },
+      "biomechanics": {
+        "analysis_quality": "high",
+        "mean_confidence_2d": 0.6942,
+        "missing_landmark_pct_2d": 1.76,
+        "repetitions_detected": 1,
+        "angles_2d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 70.12,
+            "max_deg": 177.71,
+            "mean_deg": 159.04,
+            "rom_deg": 107.59
+          },
+          "right_knee_flexion": {
+            "min_deg": 51.79,
+            "max_deg": 179.26,
+            "mean_deg": 137.56,
+            "rom_deg": 127.46
+          },
+          "left_hip_flexion": {
+            "min_deg": 70.59,
+            "max_deg": 179.87,
+            "mean_deg": 158.91,
+            "rom_deg": 109.28
+          },
+          "right_hip_flexion": {
+            "min_deg": 51.14,
+            "max_deg": 170.96,
+            "mean_deg": 132.48,
+            "rom_deg": 119.81
+          },
+          "left_elbow_angle": {
+            "min_deg": 19.62,
+            "max_deg": 26.09,
+            "mean_deg": 21.87,
+            "rom_deg": 6.48
+          },
+          "right_elbow_angle": {
+            "min_deg": 28.73,
+            "max_deg": 47.46,
+            "mean_deg": 35.0,
+            "rom_deg": 18.73
+          },
+          "trunk_inclination": {
+            "min_deg": 2.22,
+            "max_deg": 14.54,
+            "mean_deg": 7.67,
+            "rom_deg": 12.32
+          }
+        },
+        "angles_3d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 40.97,
+            "max_deg": 165.89,
+            "mean_deg": 126.62,
+            "rom_deg": 124.92
+          },
+          "right_knee_flexion": {
+            "min_deg": 56.48,
+            "max_deg": 175.9,
+            "mean_deg": 127.7,
+            "rom_deg": 119.42
+          },
+          "left_hip_flexion": {
+            "min_deg": 76.94,
+            "max_deg": 177.48,
+            "mean_deg": 144.77,
+            "rom_deg": 100.54
+          },
+          "right_hip_flexion": {
+            "min_deg": 52.0,
+            "max_deg": 164.48,
+            "mean_deg": 119.21,
+            "rom_deg": 112.47
+          },
+          "left_elbow_angle": {
+            "min_deg": 17.81,
+            "max_deg": 29.43,
+            "mean_deg": 24.87,
+            "rom_deg": 11.62
+          },
+          "right_elbow_angle": {
+            "min_deg": 53.01,
+            "max_deg": 66.47,
+            "mean_deg": 59.17,
+            "rom_deg": 13.46
+          },
+          "trunk_inclination": {
+            "min_deg": 9.42,
+            "max_deg": 26.34,
+            "mean_deg": 15.99,
+            "rom_deg": 16.92
+          }
+        },
+        "symmetry": [
+          {
+            "joint_group": "knee_flexion",
+            "left_key": "left_knee_flexion",
+            "right_key": "right_knee_flexion",
+            "left_rom_deg": 107.59,
+            "right_rom_deg": 127.46,
+            "rom_diff_deg": 19.87,
+            "left_min_deg": 70.12,
+            "right_min_deg": 51.79,
+            "min_angle_diff_deg": 18.33,
+            "mean_instant_diff_deg": 10.26,
+            "max_instant_diff_deg": 31.42,
+            "peak_diff_frame": 29,
+            "paired_valid_pct": 86.67
+          },
+          {
+            "joint_group": "hip_flexion",
+            "left_key": "left_hip_flexion",
+            "right_key": "right_hip_flexion",
+            "left_rom_deg": 109.28,
+            "right_rom_deg": 119.81,
+            "rom_diff_deg": 10.53,
+            "left_min_deg": 70.59,
+            "right_min_deg": 51.14,
+            "min_angle_diff_deg": 19.45,
+            "mean_instant_diff_deg": 15.38,
+            "max_instant_diff_deg": 28.77,
+            "peak_diff_frame": 29,
+            "paired_valid_pct": 86.67
+          },
+          {
+            "joint_group": "elbow_angle",
+            "left_key": "left_elbow_angle",
+            "right_key": "right_elbow_angle",
+            "left_rom_deg": 6.48,
+            "right_rom_deg": 18.73,
+            "rom_diff_deg": 12.25,
+            "left_min_deg": 19.62,
+            "right_min_deg": 28.73,
+            "min_angle_diff_deg": 9.11,
+            "mean_instant_diff_deg": 13.13,
+            "max_instant_diff_deg": 27.06,
+            "peak_diff_frame": 45,
+            "paired_valid_pct": 100.0
+          }
+        ]
+      }
+    },
+    "squat_outdoor_front": {
+      "video_meta": {
+        "video_path": "/Users/harshilbharatbhaiprajapati/Documents/ATHLETIQ-AI/datasets/benchmark_clips/squat_outdoor_front.mp4",
+        "width": 3840,
+        "height": 2160,
+        "source_fps": 29.97,
+        "total_frames_reported": 361,
+        "frames_sampled": 120,
+        "frame_step": 2
+      },
+      "rtmpose_m_metrics": {
+        "model_id": "rtmpose_m_coco",
+        "clip_name": "squat_outdoor_front",
+        "frames_processed": 120,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 121.44,
+        "mean_inference_ms": 77.93,
+        "p50_inference_ms": 72.68,
+        "p95_inference_ms": 106.22,
+        "effective_fps": 12.83,
+        "peak_rss_mb": 735.41,
+        "mean_keypoint_confidence": 0.8934,
+        "p10_keypoint_confidence": 0.7821,
+        "missing_landmark_pct": 0.0,
+        "core_joint_missing_pct": 0.0,
+        "normalized_rms_jitter_2d": 0.004962,
+        "supports_3d": false,
+        "bone_length_cv_3d": null,
+        "jitter_3d": null,
+        "error": null
+      },
+      "posemamba_l_metrics": {
+        "model_id": "posemamba_l",
+        "clip_name": "squat_outdoor_front",
+        "frames_processed": 120,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 490.67,
+        "mean_inference_ms": 169.54,
+        "p50_inference_ms": 169.54,
+        "p95_inference_ms": 169.54,
+        "effective_fps": 5.9,
+        "peak_rss_mb": 765.06,
+        "mean_keypoint_confidence": 0.8805,
+        "p10_keypoint_confidence": 0.7722,
+        "missing_landmark_pct": 0.0,
+        "core_joint_missing_pct": 0.0,
+        "normalized_rms_jitter_2d": 0.0,
+        "supports_3d": true,
+        "bone_length_cv_3d": 0.0278,
+        "jitter_3d": 0.004657,
+        "error": null
+      },
+      "posemamba_details": {
+        "active_device": "mps",
+        "flip_tta": true,
+        "sequence_elapsed_ms": 20344.74,
+        "per_frame_amortized_ms": 169.54,
+        "effective_fps": 5.9,
+        "raw_bone_length_cv_3d": 0.0278,
+        "smoothed_bone_length_cv_3d": 0.0312,
+        "raw_jitter_3d": 0.004657,
+        "smoothed_jitter_3d": 0.003186
+      },
+      "memory_mb": {
+        "rss_start_mb": 735.41,
+        "rss_peak_2d_mb": 735.41,
+        "rss_after_2d_release_mb": 764.78,
+        "rss_peak_3d_mb": 765.06,
+        "rss_after_3d_release_mb": 261.41
+      },
+      "biomechanics": {
+        "analysis_quality": "high",
+        "mean_confidence_2d": 0.8934,
+        "missing_landmark_pct_2d": 0.0,
+        "repetitions_detected": 0,
+        "angles_2d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 159.54,
+            "max_deg": 180.0,
+            "mean_deg": 172.42,
+            "rom_deg": 20.46
+          },
+          "right_knee_flexion": {
+            "min_deg": 170.54,
+            "max_deg": 180.0,
+            "mean_deg": 176.39,
+            "rom_deg": 9.46
+          },
+          "left_hip_flexion": {
+            "min_deg": 150.79,
+            "max_deg": 169.82,
+            "mean_deg": 163.25,
+            "rom_deg": 19.02
+          },
+          "right_hip_flexion": {
+            "min_deg": 164.91,
+            "max_deg": 171.68,
+            "mean_deg": 169.21,
+            "rom_deg": 6.77
+          },
+          "left_elbow_angle": {
+            "min_deg": 22.15,
+            "max_deg": 179.59,
+            "mean_deg": 108.43,
+            "rom_deg": 157.44
+          },
+          "right_elbow_angle": {
+            "min_deg": 28.48,
+            "max_deg": 179.94,
+            "mean_deg": 110.29,
+            "rom_deg": 151.46
+          },
+          "trunk_inclination": {
+            "min_deg": 0.5,
+            "max_deg": 2.89,
+            "mean_deg": 1.47,
+            "rom_deg": 2.38
+          }
+        },
+        "angles_3d_summary": {
+          "left_knee_flexion": {
+            "min_deg": 92.21,
+            "max_deg": 139.31,
+            "mean_deg": 117.16,
+            "rom_deg": 47.1
+          },
+          "right_knee_flexion": {
+            "min_deg": 94.01,
+            "max_deg": 132.7,
+            "mean_deg": 115.34,
+            "rom_deg": 38.69
+          },
+          "left_hip_flexion": {
+            "min_deg": 78.66,
+            "max_deg": 152.8,
+            "mean_deg": 116.58,
+            "rom_deg": 74.13
+          },
+          "right_hip_flexion": {
+            "min_deg": 84.26,
+            "max_deg": 146.61,
+            "mean_deg": 117.96,
+            "rom_deg": 62.35
+          },
+          "left_elbow_angle": {
+            "min_deg": 26.33,
+            "max_deg": 173.35,
+            "mean_deg": 88.28,
+            "rom_deg": 147.02
+          },
+          "right_elbow_angle": {
+            "min_deg": 30.68,
+            "max_deg": 167.88,
+            "mean_deg": 86.52,
+            "rom_deg": 137.19
+          },
+          "trunk_inclination": {
+            "min_deg": 11.67,
+            "max_deg": 41.66,
+            "mean_deg": 25.97,
+            "rom_deg": 29.98
+          }
+        },
+        "symmetry": [
+          {
+            "joint_group": "knee_flexion",
+            "left_key": "left_knee_flexion",
+            "right_key": "right_knee_flexion",
+            "left_rom_deg": 20.46,
+            "right_rom_deg": 9.46,
+            "rom_diff_deg": 11.0,
+            "left_min_deg": 159.54,
+            "right_min_deg": 170.54,
+            "min_angle_diff_deg": 11.0,
+            "mean_instant_diff_deg": 3.99,
+            "max_instant_diff_deg": 11.11,
+            "peak_diff_frame": 17,
+            "paired_valid_pct": 100.0
+          },
+          {
+            "joint_group": "hip_flexion",
+            "left_key": "left_hip_flexion",
+            "right_key": "right_hip_flexion",
+            "left_rom_deg": 19.02,
+            "right_rom_deg": 6.77,
+            "rom_diff_deg": 12.25,
+            "left_min_deg": 150.79,
+            "right_min_deg": 164.91,
+            "min_angle_diff_deg": 14.12,
+            "mean_instant_diff_deg": 5.96,
+            "max_instant_diff_deg": 14.67,
+            "peak_diff_frame": 17,
+            "paired_valid_pct": 100.0
+          },
+          {
+            "joint_group": "elbow_angle",
+            "left_key": "left_elbow_angle",
+            "right_key": "right_elbow_angle",
+            "left_rom_deg": 157.44,
+            "right_rom_deg": 151.46,
+            "rom_diff_deg": 5.98,
+            "left_min_deg": 22.15,
+            "right_min_deg": 28.48,
+            "min_angle_diff_deg": 6.33,
+            "mean_instant_diff_deg": 3.42,
+            "max_instant_diff_deg": 11.27,
+            "peak_diff_frame": 9,
+            "paired_valid_pct": 100.0
+          }
+        ]
+      },
+      "mediapipe_heavy_rollback_metrics": {
+        "model_id": "mediapipe_heavy",
+        "clip_name": "squat_outdoor_front",
+        "frames_processed": 120,
+        "detection_success_rate": 1.0,
+        "cold_load_ms": 1326.67,
+        "mean_inference_ms": 64.97,
+        "p50_inference_ms": 63.97,
+        "p95_inference_ms": 68.76,
+        "effective_fps": 15.39,
+        "peak_rss_mb": 1076.81,
+        "mean_keypoint_confidence": 0.9799,
+        "p10_keypoint_confidence": 0.9287,
+        "missing_landmark_pct": 0.0,
+        "core_joint_missing_pct": 0.0,
+        "normalized_rms_jitter_2d": 0.004544,
+        "supports_3d": true,
+        "bone_length_cv_3d": 0.0861,
+        "jitter_3d": 0.048729,
+        "error": null
+      }
+    }
+  }
+}

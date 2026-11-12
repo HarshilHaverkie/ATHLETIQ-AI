@@ -1,0 +1,109 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-athletiq}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-athletiq_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-athletiq_ai}
+    ports:
+      - "${ATHLETIQ_PG_PORT:-5438}:5432"
+    volumes:
+      - athletiq_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-athletiq} -d ${POSTGRES_DB:-athletiq_ai}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${ATHLETIQ_REDIS_PORT:-6388}:6379"
+    volumes:
+      - athletiq_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-athletiq}:${POSTGRES_PASSWORD:-athletiq_dev}@postgres:5432/${POSTGRES_DB:-athletiq_ai}
+      DATABASE_SYNC_URL: postgresql+psycopg://${POSTGRES_USER:-athletiq}:${POSTGRES_PASSWORD:-athletiq_dev}@postgres:5432/${POSTGRES_DB:-athletiq_ai}
+      REDIS_URL: redis://redis:6379/3
+      CELERY_BROKER_URL: redis://redis:6379/4
+      CELERY_RESULT_BACKEND: redis://redis:6379/5
+      STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+      LOCAL_STORAGE_ROOT: /data/storage
+      MODEL_CHECKPOINT_DIR: /data/models/checkpoints
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-athletiq-docker-dev-secret-change-in-production-64chars-min}
+      DEFAULT_2D_POSE_MODEL: ${DEFAULT_2D_POSE_MODEL:-rtmpose_m_coco}
+      DEFAULT_3D_POSE_MODEL: ${DEFAULT_3D_POSE_MODEL:-posemamba_l}
+      ENABLE_3D_POSE: ${ENABLE_3D_POSE:-true}
+      PROCESSING_DEVICE: ${PROCESSING_DEVICE:-cpu}
+      POSE3D_DEVICE: ${POSE3D_DEVICE:-auto}
+      POSEMAMBA_FLIP_TTA: ${POSEMAMBA_FLIP_TTA:-true}
+      ONNX_EXECUTION_PROVIDERS: ${ONNX_EXECUTION_PROVIDERS:-CPUExecutionProvider}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ENABLE_AI_EXPLANATIONS: ${ENABLE_AI_EXPLANATIONS:-false}
+      DEMO_MODE: ${DEMO_MODE:-true}
+    ports:
+      - "${ATHLETIQ_API_PORT:-8008}:8008"
+    volumes:
+      - athletiq_storage:/data/storage
+      - athletiq_models:/data/models/checkpoints
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  worker:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    command: ["celery", "-A", "app.workers.celery_app", "worker", "--loglevel=info", "--concurrency=1"]
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-athletiq}:${POSTGRES_PASSWORD:-athletiq_dev}@postgres:5432/${POSTGRES_DB:-athletiq_ai}
+      DATABASE_SYNC_URL: postgresql+psycopg://${POSTGRES_USER:-athletiq}:${POSTGRES_PASSWORD:-athletiq_dev}@postgres:5432/${POSTGRES_DB:-athletiq_ai}
+      REDIS_URL: redis://redis:6379/3
+      CELERY_BROKER_URL: redis://redis:6379/4
+      CELERY_RESULT_BACKEND: redis://redis:6379/5
+      STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+      LOCAL_STORAGE_ROOT: /data/storage
+      MODEL_CHECKPOINT_DIR: /data/models/checkpoints
+      DEFAULT_2D_POSE_MODEL: ${DEFAULT_2D_POSE_MODEL:-rtmpose_m_coco}
+      DEFAULT_3D_POSE_MODEL: ${DEFAULT_3D_POSE_MODEL:-posemamba_l}
+      ENABLE_3D_POSE: ${ENABLE_3D_POSE:-true}
+      PROCESSING_DEVICE: ${PROCESSING_DEVICE:-cpu}
+      POSE3D_DEVICE: ${POSE3D_DEVICE:-auto}
+      POSEMAMBA_FLIP_TTA: ${POSEMAMBA_FLIP_TTA:-true}
+      ONNX_EXECUTION_PROVIDERS: ${ONNX_EXECUTION_PROVIDERS:-CPUExecutionProvider}
+    volumes:
+      - athletiq_storage:/data/storage
+      - athletiq_models:/data/models/checkpoints
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/frontend.Dockerfile
+    ports:
+      - "${ATHLETIQ_WEB_PORT:-8088}:80"
+    depends_on:
+      - backend
+
+volumes:
+  athletiq_pgdata:
+  athletiq_redisdata:
+  athletiq_storage:
+  athletiq_models:
+
